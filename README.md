@@ -13,9 +13,10 @@ Possuo experiência em análise de dados, desenvolvimento de dashboards, gestão
 
 
 ## 🗂Projetos em destaque
-- [**Manual Git & GitHub**](https://github.com/J-neres/manual-git-github) — Manual prático de Git, GitHub e terminais para auxiliar no dia a dia.
 - [**Análise de Logística**](https://github.com/J-neres/Analise-logistica) — ETL, análise dos dados e criação de dashboard de logística.
+- [**Pipeline de Dados na AWS**](https://github.com/J-neres/Pipeline-de-Dados-Serverless-AWS.git) — Pipeline de dados na AWS que transforma arquivo CSV em tabela consultável por SQL.
 - [**Modelagem de Dados - Controle de Jogos**](https://github.com/J-neres/Modelagem-de-Dados-Controle-de-Jogos) — Modelagem relacional em MySQL Workbench para sistema de controle de jogos.
+- [**Manual Git & GitHub**](https://github.com/J-neres/manual-git-github) — Manual prático de Git, GitHub e terminais para auxiliar no dia a dia.
 
 
 
