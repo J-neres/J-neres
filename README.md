@@ -21,7 +21,7 @@ Possuo experiência em análise de dados, desenvolvimento de dashboards, gestão
 
 
 ## **💼Experiência**
-**Conheça minhas experiências:**  **[Juliano Neres - Currículo](https://drive.google.com/file/d/1ntwVN4eG5WYhRLIR-l6wcSDxVB76NbM8/view?usp=drive_link)**
+**Conheça minhas experiências:**  **[Juliano Neres - Currículo](https://drive.google.com/file/d/1As2XG-bcTlibRwcj3tO3dHqdkxwEfp_C/view?usp=drive_link)**
 
 
 <h2 align="left">🌎Conecte-se comigo:</h3>
